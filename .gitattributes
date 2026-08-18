@@ -1,0 +1,7 @@
+# SHA256SUMS is computed over the exact bytes of the files it lists, and the
+# vendor XML ships with CRLF line endings. Git must not rewrite them, or a
+# fresh clone fails `sha256sum -c SHA256SUMS`.
+* -text
+
+*.irs binary
+source/*.xml binary

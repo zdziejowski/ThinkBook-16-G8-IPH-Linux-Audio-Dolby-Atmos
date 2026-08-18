@@ -1,0 +1,8 @@
+# The scripts keep their scratch space in mktemp dirs and ~/.cache, so nothing
+# generated at runtime lands here. This covers the usual accidents instead.
+
+*.wav
+*.log
+*~
+*.swp
+.DS_Store

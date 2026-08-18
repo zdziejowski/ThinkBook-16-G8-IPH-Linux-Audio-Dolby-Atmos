@@ -1,0 +1,69 @@
+MIT License
+
+Copyright (c) 2026 Wojciech Zdziejowski <https://github.com/zdziejowski>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The licence above covers what was written for this repository: the scripts in
+scripts/, README.md, and SHA256SUMS.
+
+Two of those scripts began as adaptations of MIT-licensed upstream work, and
+the notices below apply to the portions derived from it:
+
+    identify-hardware.sh, generate-presets.sh
+    Copyright (c) 2024 contributors to thinkpad-linux-audio
+    https://github.com/mister2d/thinkpad-linux-audio
+
+    The conversion pipeline these scripts drive, and ee_to_pipewire.py which
+    produced the filter-chain configuration:
+    Copyright (c) 2026 Antoine Cellerier
+    https://github.com/antoinecellerier/speaker-tuning-to-easyeffects
+
+---
+
+NOTICE - audio assets are NOT covered by the licence above
+
+These files are vendor tuning data, not work of this repository's author:
+
+    source/*.xml                 unmodified, as shipped in the driver package
+    17AA3940/irs/*.irs           mechanically derived from it (FIR kernels)
+    17AA3940/presets/*.json      mechanically derived from it (DSP settings)
+    17AA3940/pipewire/*.conf     the same DSP settings, translated to a
+                                 PipeWire filter-chain
+
+The Dolby DAX3 tuning they contain is copyright Lenovo Group Limited and/or
+Dolby Laboratories. It was extracted from the official, publicly available
+Lenovo audio driver package for the ThinkBook 16 G8+ IPH (machine type 21VH):
+Realtek 6.0.9920.1 with Dolby DAX3 extension 11.223.258.40, DriverVer
+2026-02-22. Extraction used innoextract on the installer; no executable code
+was disassembled or reverse engineered, and no part of the driver's software is
+redistributed here.
+
+These files are included under the same rationale as the binary firmware that
+projects such as linux-firmware distribute: vendor-supplied hardware
+configuration data, unmodified or mechanically converted, needed to operate
+hardware correctly on Linux - on machines that already shipped with a licence
+for exactly this tuning.
+
+No warranty of any kind is offered for the tuning data, and no permission to
+redistribute it is granted or implied by this file. Anyone mirroring or
+forking this repository takes on that question themselves.
+
+If you are Lenovo or Dolby and have concerns about this distribution, please
+open an issue and it will be addressed.

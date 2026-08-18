@@ -1,0 +1,1611 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<device_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xml_version value="3.8.0" />
+    <dtt_version value="4.4.1.1" />
+    <tuning_version value="16" />
+    <tuning_date value="02/14/2026 14:39:19" />
+    <constant>
+        <band_20_freq fs_44100="43,129,215,301,431,603,775,947,1206,1550,2067,2756,3618,4651,5685,7063,8958,11025,13781,18777" fs_48000="47,141,234,328,469,656,844,1031,1313,1688,2250,3000,3750,4688,5813,7125,9000,11250,13875,19688" />
+        <ieq_detailed target="150,142,188,216,189,195,202,199,210,225,230,236,235,235,214,165,112,49,-24,-217" />
+        <ieq_balanced target="157,167,218,218,203,188,192,192,205,213,218,209,193,159,134,97,71,22,-90,-283" />
+        <ieq_warm target="114,146,183,169,170,128,103,90,98,126,127,140,96,85,80,66,38,-32,-132,-275" />
+        <array_20_n192 target="-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+        <array_20_zero target="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+    </constant>
+    <setting>
+        <product value="DAX 3 Windows" />
+        <sku value="DolbyAtmos" />
+        <settings_filename value="operator_settings_lenovo_default.json" />
+        <security-key value="INTELAUDIO\FUNC_01&amp;VEN_10EC&amp;DEV_0287&amp;SUBSYS_17AA3940=A2,19,62,04,57,5A,E2,CD,0C,B3,35,A5,86,06,2B,D3,8D,76,5E,3B,F5,32,F0,FF,02,AF,63,F1,C0,D9,CF,6C,B1,67,60,83,BD,05,BC,A8,03,18,F7,64,63,09,78,79,2C,31,A8,0B,A9,17,79,1C,ED,77,AC,9E,46,63,D9,22,B9,00,1F,2B,2C,B5,1C,C8,97,96,03,32,1F,D3,3B,6C,D1,57,56,90,2F,28,37,56,E9,0D,E9,A2,61,C8,C5,FB,DC,56,BB,1B,08,92,07,6C,70,14,64,02,AF,86,3B,FF,89,29,75,49,1A,7F,1E,8B,02,69,DB,90,B8,24,D9,8F,00,DE,B1,BA,B6,FA,53,95,63,F4,46,5C,E9,EE,95,B6,57,11,12,41,EE,C3,5F,D7,03,17,2A,CA,49,E4,D3,8F,73,21,97,03,D9,8C,7F,CF,F1,0F,3B,9E,0A,D0,F1,50,14,C6,3A,AC,41,43,57,80,3B,7F,87,48,61,C7,10,04,56,EC,C4,BA,D2,84,DD,E0,6B,8C,B8,DE,E4,92,7F,CD,3E,BB,CA,94,45,0C,2B,4B,E8,AA,6C,D8,EF,8E,1B,43,6F,80,81,2C,FC,B4,67,F3,32,AE,D4,95,F9,D2,EF,41,65,59,EB,21,08,78,F6,1D,42,E6,72,C9,A7,A8,92,3B,3D,17,47,92,91,61,7B,5B,CF,4F,5A,0D,98,74,27,91,F3,07,D5,6B,8D,F6,71,C7,3F,25,83,63,E7,0F,0F,FB,4C,9A,30,35,D9,09,9F,E3,59,86,20,46,76,02,D0,EF,2F,87,A7,FC,E9,46,56,3C,3C,6F,FD,EC,FF,5E,FB,B3,A1,0D,5A,96,1D,4C,EE,9F,C5,8C,2B,14,D7,DF,72,4E,5B,76,51,EC,1E,BC,05,33,C4,93,60,49,F0,77,73,CE,C3,F7,E9,5D,94,24,E5,5C,44,D4,CF,1A,13,97,37,BD,E6,A1,FA,70,2A,BE,3C,87,58,91,C5,54,40,86,77,CB,8A,78,5A,7C,17,9A,82,62,1C,7E,98,4F,17,CD,90,85,10,B4,B8,42,2F,6C,3B,40,42,8E,B2,FE,0F,E5,51,3D,23,E9,15,D9,BF,39,26,B4,9A,54,BD,CE,16,2B,F5,E9,D0,41,C6,6F,34,36,68,A0,94,9D,87,10,6B,19,D8,C8,C6,9E,0C,5B,93,32,9E,B5,37,29,E0,99,0A,43,BA,9B,C1,15,E8,D0,75,B5,12,C2,96,B6,15,22,6D,E3,34,8F,A2,25,66,06,6E,D5,83,28,A2,40,07,8E,70,C1,4B,4C,1A,A6,97,8F,71,3C,3F,08,FC,E2,C2,B4,12,EE,7A,EA" />
+    </setting>
+    <endpoint type="internal_speaker" brand="Generic" model="Default" operating_mode="normal" fs="48000" total_count="2" front_count="2" side_count="0" height_count="0" has_subwoofer="0">
+        <speaker-config>
+            <front-count value="2" />
+            <side-count value="0" />
+            <height-count value="0" />
+            <subwoofer-count value="0" />
+            <output-count value="2" />
+            <speaker name="Left" sbf_eq_enable="0">
+                <speaker-way output_route="0" delay="0" />
+            </speaker>
+            <speaker name="Right" sbf_eq_enable="0">
+                <speaker-way output_route="1" delay="0" />
+            </speaker>
+        </speaker-config>
+        <profile type="dynamic">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="5" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="1" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="1" />
+                <mi-dv-leveler-steering-enable value="1" />
+                <mi-ieq-steering-enable value="1" />
+                <mi-surround-compressor-steering-enable value="1" />
+                <mi-virt-steering-enable value="1" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="96" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="5" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="movie">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="5" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="96" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="5" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="music">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="0" />
+                <dialog-enhancer-amount value="7" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="0" />
+                <surround-decoder-enable value="0" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="0" />
+                <volume-leveler-drc-enable value="0" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="2" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="0" />
+                <output-mode-partial-height-virtualizer-enable value="0" />
+                <output-mode>
+                    <processing_mode value="1" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,20,56,16,-150,-138,-86,-72,-2,2,-2,-4,0,0,0,8,14,-32,-16,16" />
+                    <ch_01 value="-48,32,68,30,-150,-116,-74,-26,-2,2,-2,-4,0,0,0,8,14,-32,-16,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="ECC1pQIABAABAAAAAAAAANd+/f+z/QAA2H4BAAAAAAAAANd+/f+z/QAA2H4BAAEAAQAAANd+/f+z/QAA2H4BAAEAAQAAANd+/f+z/QAA2H4BAAAAAAAAAO9+/v/j/QAA8H4BAAAAAAAAAO9+/v/j/QAA8H4BAAEAAQAAAO9+/v/j/QAA8H4BAAEAAQAAAO9+/v/j/QAA8H4BAAAAAAAAAGt////Y/gAAbH8BAAAAAAAAAGt////Y/gAAbH8BAAEAAQAAAGt////Y/gAAbH8BAAEAAQAAAGt////Y/gAAbH8BAAAAAAAAAHh////w/gAAeH8BAAAAAAAAAHh////w/gAAeH8BAAEAAQAAAHh////w/gAAeH8BAAEAAQAAAHh////w/gAAeH8BAAAAAAAAALZ/AABs/wAAtn8BAAAAAAAAALZ/AABs/wAAtn8BAAEAAQAAALZ/AABs/wAAtn8BAAEAAQAAALZ/AABs/wAAtn8BAAAAAAAAALx/AAB4/wAAvH8BAAAAAAAAALx/AAB4/wAAvH8BAAEAAQAAALx/AAB4/wAAvH8BAAEAAQAAALx/AAB4/wAAvH8=" />
+                </filter_coefficients>
+                <mb-compressor-enable value="1" />
+                <mb-compressor-tuning>
+                    <group_count value="3" />
+                    <band_group_0 value="4,-140,16912,10,20,47" />
+                    <band_group_1 value="12,0,32767,10,20,0" />
+                    <band_group_2 value="20,-59,8456,10,20,36" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-124,-112,-256,-274,-286,-284,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-316,-304,-448,-466,-478,-476,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,248,198,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters>
+                    <filter speaker="0" enabled="1" type="7" f0="90" order="4" />
+                    <filter speaker="0" enabled="0" type="3" f0="4000" gain="3.000000" s="1.000000" />
+                    <filter speaker="1" enabled="1" type="7" f0="90" order="4" />
+                    <filter speaker="1" enabled="0" type="3" f0="4000" gain="3.000000" s="1.000000" />
+                </speaker-peq-filters>
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="game">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="0" />
+                <dialog-enhancer-amount value="7" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="0" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="0" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="voice">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="8" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="0" />
+                <surround-decoder-enable value="0" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="0" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="0" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="0" />
+                <output-mode-partial-height-virtualizer-enable value="0" />
+                <output-mode>
+                    <processing_mode value="1" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="0,0,0,0,0,32,16,16,48,96,0,-48,48,32,0,32,0,0,0,0" />
+                    <ch_01 value="0,0,0,0,0,32,16,32,112,112,-64,-48,48,32,0,32,0,0,0,0" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="voice_onlinecourse">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="5" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="0" />
+                <surround-decoder-enable value="0" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="64" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="0" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="0" />
+                <output-mode-partial-height-virtualizer-enable value="0" />
+                <output-mode>
+                    <processing_mode value="1" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="personalize_user1">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="10" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="48" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="3" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="personalize_user2">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="10" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="48" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="3" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="personalize_user3">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="1" />
+                <dialog-enhancer-amount value="10" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="48" />
+                <surround-decoder-enable value="1" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="96" />
+                <volume-leveler-enable value="1" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="3" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="1" />
+                <output-mode-partial-height-virtualizer-enable value="1" />
+                <output-mode>
+                    <processing_mode value="11" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 value="-48,80,96,16,-48,-16,-32,-32,0,48,-48,-96,0,-16,-32,32,32,-32,-16,16" />
+                    <ch_01 value="-48,96,112,32,-48,-16,-32,-16,64,64,-112,-96,0,-16,-32,32,32,0,0,16" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="1" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="224,224,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="1" />
+                <regulator-tuning>
+                    <threshold_high value="-160,-224,-256,-240,-192,-208,-144,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                    <threshold_low value="-352,-416,-448,-432,-384,-400,-336,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192,-192" />
+                    <isolated_band value="1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+        <profile type="off">
+            <tuning-cp>
+                <init-info>
+                    <mi_process_disable value="0" />
+                    <virtual_bass_process_enable value="0" />
+                    <mode value="0" />
+                    <max_num_objects value="0" />
+                </init-info>
+                <audio-optimizer-enable value="0" />
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <bass-enhancer-enable value="0" />
+                <bass-enhancer-boost value="0" />
+                <bass-enhancer-cutoff-frequency value="200" />
+                <bass-enhancer-width value="16" />
+                <bass-extraction-enable value="0" />
+                <bass-extraction-cutoff-frequency value="200" />
+                <calibration-boost value="0" />
+                <dialog-enhancer-enable value="0" />
+                <dialog-enhancer-amount value="0" />
+                <dialog-enhancer-ducking value="0" />
+                <graphic-equalizer-enable value="0" />
+                <graphic-equalizer-bands preset="array_20_zero" />
+                <height-filter-mode value="0" />
+                <ieq-enable value="0" />
+                <ieq-amount value="10" />
+                <ieq-bands-set preset="ieq_balanced" />
+                <mi-dialog-enhancer-steering-enable value="0" />
+                <mi-dv-leveler-steering-enable value="0" />
+                <mi-ieq-steering-enable value="0" />
+                <mi-surround-compressor-steering-enable value="0" />
+                <mi-virt-steering-enable value="0" />
+                <postgain value="0" />
+                <pregain value="0" />
+                <process-optimizer-enable value="0" />
+                <process-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                    <ch_08 preset="array_20_zero" />
+                    <ch_09 preset="array_20_zero" />
+                </process-optimizer-bands>
+                <regulator-enable value="1" />
+                <regulator-overdrive value="0" />
+                <regulator-relaxation-amount value="96" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <surround-boost value="0" />
+                <surround-decoder-enable value="0" />
+                <system-gain value="0" />
+                <virtualizer-front-speaker-angle value="10" />
+                <virtualizer-height-speaker-angle value="10" />
+                <virtualizer-surround-speaker-angle value="10" />
+                <virtual-bass-mix-freqs value="94,469" />
+                <virtual-bass-mode value="0" />
+                <virtual-bass-overall-gain value="0" />
+                <virtual-bass-subgains value="-32,-144,-192" />
+                <virtual-bass-slope-gain value="0" />
+                <virtual-bass-src-freqs value="35,160" />
+                <volmax-boost value="0" />
+                <volume-leveler-enable value="0" />
+                <volume-leveler-drc-enable value="1" />
+                <volume-leveler-compressor-enable value="1" />
+                <volume-leveler-amount value="0" />
+                <volume-leveler-in-target value="-320" />
+                <volume-leveler-out-target value="-320" />
+                <volume-modeler-enable value="0" />
+                <volume-modeler-calibration value="0" />
+                <output-mode-partial-surround-virtualizer-enable value="0" />
+                <output-mode-partial-height-virtualizer-enable value="0" />
+                <output-mode>
+                    <processing_mode value="1" />
+                    <nb_output_channels value="2" />
+                    <mix_matrix value="16384,0,0,16384,11583,11583,8192,8192,16384,0,0,16384,16384,0,0,16384" />
+                    <output_ports value="1,2,3,4,5,6,7,8" />
+                </output-mode>
+            </tuning-cp>
+            <tuning-vlldp>
+                <init-info>
+                    <max_num_channels value="2" />
+                    <max_num_operations value="4" />
+                </init-info>
+                <audio-optimizer-bands>
+                    <ch_00 preset="array_20_zero" />
+                    <ch_01 preset="array_20_zero" />
+                    <ch_02 preset="array_20_zero" />
+                    <ch_03 preset="array_20_zero" />
+                    <ch_04 preset="array_20_zero" />
+                    <ch_05 preset="array_20_zero" />
+                    <ch_06 preset="array_20_zero" />
+                    <ch_07 preset="array_20_zero" />
+                </audio-optimizer-bands>
+                <audio-optimizer-enable value="0" />
+                <filter_coefficients>
+                    <coefficient value="" />
+                </filter_coefficients>
+                <mb-compressor-enable value="0" />
+                <mb-compressor-tuning>
+                    <group_count value="1" />
+                    <band_group_0 value="20,0,32767,10,20,0" />
+                    <band_group_1 value="20,0,32767,10,20,0" />
+                    <band_group_2 value="20,0,32767,10,20,0" />
+                    <band_group_3 value="20,0,32767,10,20,0" />
+                </mb-compressor-tuning>
+                <mb-compressor-channel-deviation value="0" />
+                <mb-compressor-agc-enable value="0" />
+                <mb-compressor-target-power-level value="-80" />
+                <mb-compressor-slow-gain-enable value="0" />
+                <mb-compressor-band0-slow-gain-mix-level value="256" />
+                <peak-level value="0" />
+                <postgain value="0" />
+                <regulator-stress-amount value="0,0,0,0,0,0,0,0" />
+                <regulator-distortion-slope value="16" />
+                <regulator-overdrive value="0" />
+                <regulator-timbre-preservation value="12" />
+                <regulator-speaker-dist-enable value="0" />
+                <regulator-tuning>
+                    <threshold_high preset="array_20_zero" />
+                    <threshold_low preset="array_20_n192" />
+                    <isolated_band preset="array_20_zero" />
+                </regulator-tuning>
+                <sliding-bass-enable value="0" />
+                <sliding-bass-band-boundary value="6" />
+                <sliding-bass-attack-time value="712" />
+                <sliding-bass-release-time value="500" />
+                <sliding-bass-max-level value="52" />
+                <sliding-bass-min-level value="0" />
+                <sliding-bass-gain-curve value="0,0,0,0,0" />
+                <sliding-bass-xo-frequency value="180" />
+                <sliding-bass-max-gain value="0" />
+                <system-gain value="0" />
+                <speaker-peq-enable value="1" />
+                <speaker-peq-filters />
+                <noise-gate-enable value="0" />
+                <noise-gate-threshold value="-1440" />
+            </tuning-vlldp>
+        </profile>
+    </endpoint>
+</device_data>
